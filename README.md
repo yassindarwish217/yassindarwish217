@@ -8,9 +8,9 @@ I’m a Computer Engineering student interested in how software manages state, f
 
 One order looks different to a customer, a restaurant, a rider, and an admin. I built Dawra around those four views and used SQL Server stored procedures for operations such as placing orders and assigning deliveries.
 
-[![Dawra home page showing the marketplace and four role entry points](https://raw.githubusercontent.com/yassindarwish217/dawra-marketplace/main/docs/dawra-homepage.jpg)](https://github.com/yassindarwish217/dawra-marketplace)
+[![Dawra home page showing the marketplace and four role entry points](https://raw.githubusercontent.com/yassindarwish217/dawra-marketplace/main/docs/screenshots/homepage.jpg)](https://github.com/yassindarwish217/dawra-marketplace)
 
-[Explore the project and setup](https://github.com/yassindarwish217/dawra-marketplace) · [Follow the checkout code](https://github.com/yassindarwish217/dawra-marketplace/blob/main/Shop.cs)
+[Explore the project and setup](https://github.com/yassindarwish217/dawra-marketplace) · [Follow the checkout code](https://github.com/yassindarwish217/dawra-marketplace/blob/main/Features/Customer/Shop.cs)
 
 ## DoorDasH · JavaFX board game
 
