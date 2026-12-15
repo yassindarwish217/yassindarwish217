@@ -1,4 +1,4 @@
-Yassin Darwish
+# Yassin Darwish
 
 I’m a Computer Engineering student interested in how software manages state, from marketplace orders and board-game turns to messages that need to survive a dropped connection.
 
@@ -12,11 +12,15 @@ One order looks different to a customer, a restaurant, a rider, and an admin. I 
 
 [Explore the project and setup](https://github.com/yassindarwish217/dawra-marketplace) · [Follow the checkout code](https://github.com/yassindarwish217/dawra-marketplace/blob/main/Features/Customer/Shop.cs)
 
-## DoorDasH · JavaFX board game
+## Doorway Derby · JavaFX board game
 
-The Java engine owns movement, energy, and turn order. JavaFX shows how each roll or card changed the board, and CSV files define the cards and special cells.
+**Java · JavaFX · Maven · JUnit**
 
-[See the game and run it](https://github.com/yassindarwish217/DoorDash-Game) · [Read the board engine](https://github.com/yassindarwish217/DoorDash-Game/blob/main/src/game/engine/Board.java)
+A two-player race through a monster factory, rebuilt from a course project into a complete game with three modes and Easy, Medium and Hard computer opponents that see only what a person sees. A deterministic engine is the single authority over the rules, so the UI, the computer players and a headless balance simulator all send it the same commands. 450 tests guard the engine with an 85% coverage gate.
+
+[![The first turns of a Doorway Derby match against the computer](https://raw.githubusercontent.com/yassindarwish217/doorway-derby/main/docs/media/gameplay.gif)](https://github.com/yassindarwish217/doorway-derby)
+
+[Explore the game and setup](https://github.com/yassindarwish217/doorway-derby) · [Download v1.0.0 for macOS](https://github.com/yassindarwish217/doorway-derby/releases/tag/v1.0.0) · [Read the game engine](https://github.com/yassindarwish217/doorway-derby/blob/main/src/game/engine/Game.java)
 
 ## CSEN503 · Real-time messaging system
 
