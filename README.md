@@ -1,6 +1,6 @@
 ## Hi, I'm Yassin Darwish 👋
 
-Computer Science and Engineering student at the **German University in Cairo (GUC)**. I like software that has to keep its state straight: an order seen by four different people, a board game where every turn follows the rules, and chat messages that survive a dropped connection.
+Engineering student at the **German University in Cairo (GUC)**. I like software that has to keep its state straight: an order seen by four different people, a board game where every turn follows the rules, and chat messages that survive a dropped connection.
 
 - 🔭 **Currently:** building full-stack and desktop projects and learning something new with each one
 - 🌍 **Languages:** Arabic (native), English (fluent), German and French (basic)
