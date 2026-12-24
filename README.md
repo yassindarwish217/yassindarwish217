@@ -25,7 +25,7 @@ A two-player race through a monster factory, with three game modes and Easy, Med
 | Project | What it is | Stack |
 | --- | --- | --- |
 | [Doorway Derby](https://github.com/yassindarwish217/doorway-derby) | JavaFX board game rebuilt from a course project. One deterministic engine runs the rules for the UI, three computer opponents and a headless balance simulator. **518 tests** with an 85% coverage gate, packaged as a macOS app | Java, JavaFX, Maven, JUnit |
-| [Dawra](https://github.com/yassindarwish217/dawra-marketplace) | Cairo delivery marketplace with **four roles** (customer, store, rider, admin) in English and Arabic, light and dark. SQL Server stored procedures split each checkout by store, a background worker dispatches riders and auto-cancels unaccepted orders, and pages update live. **98 xUnit tests**, including one proving two simultaneous checkouts create one order and reduce stock once; runs anywhere with Docker | C#, ASP.NET Core, SQL Server, Docker, xUnit |
+| [Dawra](https://github.com/yassindarwish217/dawra-marketplace) | Cairo delivery marketplace with **four roles** (customer, store, rider, admin) in English and Arabic, light and dark, with 16 demo restaurants. SQL Server stored procedures split each checkout by store, each store accepts or rejects its part, a background worker dispatches riders and auto-cancels unanswered orders, and pages update live. **144 xUnit tests**, including one where 50 customers buy the last 10 portions at the same moment and exactly 10 get them; runs anywhere with Docker | C#, ASP.NET Core, SQL Server, Docker, xUnit |
 
 ### 🤝 Team Projects
 
