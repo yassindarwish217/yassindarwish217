@@ -11,7 +11,7 @@ Engineering student at the **German University in Cairo (GUC)**. I like software
 <a href="https://github.com/yassindarwish217/doorway-derby"><img src="https://raw.githubusercontent.com/yassindarwish217/doorway-derby/main/docs/media/gameplay.gif" alt="The first turns of a Doorway Derby match against the computer" width="640"></a>
 
 A two-player race through a monster factory, with three game modes and Easy, Medium and Hard computer opponents.<br>
-**[⬇️ Download v1.1.0 for macOS](https://github.com/yassindarwish217/doorway-derby/releases/download/v1.1.0/DoorwayDerby-1.1.0-macOS-arm64.dmg)** · [See the code](https://github.com/yassindarwish217/doorway-derby)
+**[⬇️ Download v1.1.1 for macOS](https://github.com/yassindarwish217/doorway-derby/releases/download/v1.1.1/DoorwayDerby-1.1.1-macOS-arm64.dmg)** · [See the code](https://github.com/yassindarwish217/doorway-derby)
 
 ### 🛠️ Tech
 
